@@ -2393,3 +2393,68 @@ p { color: var(--text-secondary); }
         animation: none;
     }
 }
+
+.project-art-cybercheck {
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0.4rem;
+    background:
+        radial-gradient(circle at 82% 24%, rgba(87, 190, 220, 0.2), transparent 34%),
+        linear-gradient(135deg, #10243A, #1B3851 58%, #214A5B);
+    color: #F4F7F2;
+}
+
+.project-art-cybercheck::before {
+    position: absolute;
+    top: 12%;
+    right: 12%;
+    width: 5rem;
+    height: 5rem;
+    border: 1px solid rgba(126, 216, 229, 0.42);
+    border-radius: 50%;
+    box-shadow: 0 0 0 0.7rem rgba(126, 216, 229, 0.05), 0 0 0 1.4rem rgba(126, 216, 229, 0.035);
+    content: '';
+}
+
+.project-art-cybercheck .project-art-kicker {
+    max-width: 90%;
+    color: #87D5D6;
+    font-size: 0.46rem;
+}
+
+.project-art-cybercheck .project-art-name,
+.project-art-cybercheck .project-art-caption {
+    color: #F4F7F2;
+}
+
+.project-art-cybercheck .project-art-name {
+    font-family: var(--font-primary);
+    font-size: clamp(1.45rem, 3vw, 2.5rem);
+    font-weight: 700;
+    letter-spacing: -0.06em;
+}
+
+.project-art-cybercheck .project-art-caption {
+    margin-top: 0;
+    color: rgba(244, 247, 242, 0.72);
+    font-size: 0.58rem;
+}
+
+.cybercheck-audience {
+    position: relative;
+    z-index: 1;
+    margin-top: 0.45rem;
+    padding: 0.3rem 0.48rem;
+    border: 1px solid rgba(135, 213, 214, 0.3);
+    border-radius: 999px;
+    color: #B9E6DF;
+    font-size: 0.42rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.cybercheck-audience i {
+    padding-inline: 0.2rem;
+    color: #B7E86C;
+    font-style: normal;
+}
