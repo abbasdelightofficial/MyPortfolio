@@ -2373,10 +2373,12 @@ p { color: var(--text-secondary); }
 
 @media (max-width: 768px) {
     .nav-menu {
+        width: 104px;
+        max-width: calc(100vw - 1rem);
         align-items: center;
         gap: 0.8rem;
         overflow-y: auto;
-        padding: 5rem 1.25rem 2rem;
+        padding: 5rem 1rem 2rem;
     }
 
     .nav-link,
@@ -2457,4 +2459,92 @@ p { color: var(--text-secondary); }
     padding-inline: 0.2rem;
     color: #B7E86C;
     font-style: normal;
+}
+
+.hero-feature {
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    width: max-content;
+    max-width: 220px;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.7rem 0.9rem;
+    border: 1px solid rgba(244, 242, 233, 0.22);
+    border-radius: 0.85rem;
+    background: rgba(15, 23, 18, 0.68);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
+    color: #F4F2E9;
+    backdrop-filter: blur(14px);
+    animation: hero-feature-float 6s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.hero-feature-mobile { top: 27%; left: 59%; }
+.hero-feature-store { top: 49%; right: 6%; animation-delay: -2s; }
+.hero-feature-booking { right: 23%; bottom: 17%; animation-delay: -4s; }
+
+.hero-feature-icon {
+    display: grid;
+    width: 2rem;
+    height: 2rem;
+    flex: 0 0 2rem;
+    place-items: center;
+    border: 1px solid rgba(183, 232, 108, 0.35);
+    border-radius: 50%;
+    background: rgba(183, 232, 108, 0.12);
+    color: #C8F184;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.hero-feature-copy strong,
+.hero-feature-copy small {
+    display: block;
+}
+
+.hero-feature-copy strong {
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.hero-feature-copy small {
+    margin-top: 0.15rem;
+    color: rgba(244, 242, 233, 0.68);
+    font-size: 0.58rem;
+    line-height: 1.3;
+}
+
+@keyframes hero-feature-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+@media (max-width: 768px) {
+    .hero-feature {
+        max-width: 168px;
+        gap: 0.5rem;
+        padding: 0.55rem 0.65rem;
+        border-radius: 0.72rem;
+        background: rgba(12, 19, 15, 0.72);
+    }
+
+    .hero-feature-mobile { top: 18%; left: 3%; }
+    .hero-feature-store { top: 31%; right: 3%; }
+    .hero-feature-booking { top: 44%; right: auto; bottom: auto; left: 4%; }
+
+    .hero-feature-icon {
+        width: 1.7rem;
+        height: 1.7rem;
+        flex-basis: 1.7rem;
+        font-size: 0.85rem;
+    }
+
+    .hero-feature-copy strong { font-size: 0.65rem; }
+    .hero-feature-copy small { font-size: 0.53rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-feature { animation: none; }
 }
